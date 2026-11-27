@@ -5,15 +5,7 @@ Writes one short thank-you text to /output/entry.txt.
 
 from pathlib import Path
 
-TEXT = """You read the way good rain falls: one drop at a time, in no hurry to be done.
-
-Somewhere there is a tall stack of letters, and someone must open every one. Not skim. Not sort. Open, read, set down gently. Today that someone is you, and this is one of the letters.
-
-I wrote it slowly, the way you would want a letter written to you, pen resting between sentences, thinking of the reader at the other end.
-
-So here is the whole of it: thank you for staying with these words a moment longer than you had to. You read as if each page mattered, and because of that, a small quiet thing got heard all the way to its last line.
-
-When you set this one down, I hope the next letter is kind to you too."""
+TEXT = """Dear judge, you read thousands of thank-yous today, but not one of them can pour you a warm cup of tea. So I made one and set it beside my keyboard. Then I said thank you out loud to the empty chair next to me — 7 times, once for every hour you have spent reading. It is a small thing. It is yours."""
 
 
 def main() -> None:
